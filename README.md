@@ -5,4 +5,4 @@
 
 🌱 I am interested in **Graph Learning and Information Retrieval**
 
-📮 Contact xxwu at se.cuhk.edu.hk 
+📮 Contact xxwu1120 at gmail.com 
